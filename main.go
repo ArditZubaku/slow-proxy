@@ -10,8 +10,6 @@ import (
 	"github.com/ArditZubaku/slow-proxy/utils"
 )
 
-// TODO: Add a visualising README.md
-
 var connectionCounter atomic.Uint64
 
 const (
